@@ -137,10 +137,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-03T17:59:50Z",
-                "open_issues": 23,
+                "open_issues": 22,
                 "owner": "OffcierCia",
                 "repo": "DeFi-Developer-Road-Map",
-                "stars": 10901,
+                "stars": 10903,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -212,11 +212,11 @@
                 "id": 21233191,
                 "language": "Go",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-25T09:44:34Z",
-                "open_issues": 891,
+                "last_commit": "2026-12-01T21:50:34Z",
+                "open_issues": 889,
                 "owner": "ipfs",
                 "repo": "kubo",
-                "stars": 17193,
+                "stars": 17194,
                 "topics": [
                   "ipfs"
                 ]
@@ -239,7 +239,7 @@
                 "open_issues": 384,
                 "owner": "EOSIO",
                 "repo": "eos",
-                "stars": 11162,
+                "stars": 11161,
                 "topics": [
                   "eosio"
                 ]
@@ -293,7 +293,7 @@
                 "language": "C#",
                 "license": "MIT",
                 "last_commit": "2026-11-27T17:13:18Z",
-                "open_issues": 257,
+                "open_issues": 258,
                 "owner": "neo-project",
                 "repo": "neo",
                 "stars": 3538,
@@ -316,11 +316,11 @@
                 "id": 113932055,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T13:54:07Z",
-                "open_issues": 493,
+                "last_commit": "2026-12-02T08:13:46Z",
+                "open_issues": 492,
                 "owner": "FISCO-BCOS",
                 "repo": "FISCO-BCOS",
-                "stars": 2621,
+                "stars": 2620,
                 "topics": [
                   "bcos",
                   "blockchain",
@@ -361,7 +361,7 @@
                 "open_issues": 11,
                 "owner": "citahub",
                 "repo": "cita",
-                "stars": 1302,
+                "stars": 1301,
                 "topics": [
                   "blockchain",
                   "consensus",
@@ -526,8 +526,8 @@
                 "id": 64700934,
                 "language": "Solidity",
                 "license": "MIT",
-                "last_commit": "2026-12-01T03:40:16Z",
-                "open_issues": 349,
+                "last_commit": "2026-12-02T20:20:19Z",
+                "open_issues": 345,
                 "owner": "OpenZeppelin",
                 "repo": "openzeppelin-contracts",
                 "stars": 27372,
@@ -557,7 +557,7 @@
                 "open_issues": 527,
                 "owner": "ConsenSys-archive",
                 "repo": "truffle",
-                "stars": 13897,
+                "stars": 13898,
                 "topics": [
                   "blockchain",
                   "ethereum",
@@ -584,7 +584,7 @@
                 "id": 67328052,
                 "language": "Java",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T09:27:18Z",
+                "last_commit": "2026-12-01T17:58:33Z",
                 "open_issues": 154,
                 "owner": "LFDT-web3j",
                 "repo": "web3j",
@@ -652,7 +652,7 @@
                 "open_issues": 40,
                 "owner": "sc-forks",
                 "repo": "solidity-coverage",
-                "stars": 998,
+                "stars": 997,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:31:22.383Z"
@@ -988,7 +988,7 @@
                 "open_issues": 195,
                 "owner": "bitcoinbook",
                 "repo": "bitcoinbook",
-                "stars": 25364,
+                "stars": 25370,
                 "topics": [
                   "bitcoin",
                   "bitcoin-api",
@@ -1178,8 +1178,8 @@
                 "id": 127246132,
                 "language": "TypeScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-30T13:57:45Z",
-                "open_issues": 148,
+                "last_commit": "2026-12-02T20:25:15Z",
+                "open_issues": 149,
                 "owner": "reown-com",
                 "repo": "appkit",
                 "stars": 5457,
@@ -1410,7 +1410,7 @@
                 "open_issues": 64,
                 "owner": "nostr-protocol",
                 "repo": "nostr",
-                "stars": 12158,
+                "stars": 12162,
                 "topics": [
                   "nostr"
                 ]
@@ -1541,11 +1541,11 @@
                 "id": 44971752,
                 "language": "Python",
                 "license": "CC0-1.0",
-                "last_commit": "2026-11-30T21:47:31Z",
-                "open_issues": 618,
+                "last_commit": "2026-12-02T20:25:59Z",
+                "open_issues": 615,
                 "owner": "ethereum",
                 "repo": "EIPs",
-                "stars": 14075,
+                "stars": 14076,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:31:22.383Z"
@@ -1576,7 +1576,7 @@
             "open_issues": 18,
             "owner": "chaozh",
             "repo": "awesome-blockchain-cn",
-            "stars": 18939,
+            "stars": 18941,
             "topics": []
           },
           "title": "Awesome Ethereum",
@@ -1597,7 +1597,7 @@
             "open_issues": 18,
             "owner": "chaozh",
             "repo": "awesome-blockchain-cn",
-            "stars": 18939,
+            "stars": 18941,
             "topics": []
           },
           "title": "Awesome Fabric",
@@ -1608,7 +1608,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T16:15:57.682Z",
+    "last_updated": "2026-12-02T21:43:12.751Z",
     "original_repository_info": {
       "archived": false,
       "description": "收集所有区块链(BlockChain)技术开发相关资料，包括Fabric和Ethereum开发资料",
@@ -1620,7 +1620,7 @@
       "open_issues": 18,
       "owner": "chaozh",
       "repo": "awesome-blockchain-cn",
-      "stars": 18939,
+      "stars": 18941,
       "topics": []
     },
     "original_repository_sha": "7bf73d8bca4697757d60fb4027b5032294856806",
